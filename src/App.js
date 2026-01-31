@@ -89,6 +89,7 @@ function App() {
             {number}
           </button>
         ))}
+        <div style={{ marginLeft: "30px", fontWeight: "bold" }}>Total records: {posts.length}</div>
       </div>
  
     </div>
